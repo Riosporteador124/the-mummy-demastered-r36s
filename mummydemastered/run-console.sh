@@ -17,7 +17,7 @@ mkdir -p "$root/reports"
 chmod u+x "$root/ua_host" 2>/dev/null || true
 if [[ ! -s $root/mummy.apk || ! -s $root/.mummy-r3.json || ! -s $root/android_package.json ||
       ! -s $root/main.1.com.portlandia.mummydemastered.obb || -e $root/.source-cleanup.pending.json ||
-      $(cat "$root/.mummy-r3.json" 2>/dev/null) != "R3-$(stat -c %s "$root/mummy.apk" 2>/dev/null)" ]]; then
+      $(cat "$root/.mummy-r3.json" 2>/dev/null) != "R3-43-$(stat -c %s "$root/mummy.apk" 2>/dev/null)" ]]; then
     if [[ $(uname -m) != aarch64 ]]; then
         echo "La preparación en consola requiere AArch64. Usa Preparar en Windows.cmd." >&2
         exit 4

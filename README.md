@@ -1,23 +1,31 @@
 <h1 align="center">The Mummy Demastered</h1>
-<p align="center"><strong>PC · R36S y R36 Max · Port de Dani · R3 en pruebas</strong></p>
+<p align="center"><strong>PC · R36S y R36 Max · Port de Dani · R3 · Cámara 4:3 · En pruebas</strong></p>
 <p align="center"><img src="portada.jpg" width="540" alt="The Mummy Demastered"></p>
 <p align="center">
-<a href="https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/download/r36s-2026-12-28/the-mummy-demastered-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port ZIP"></a>
+<a href="https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/download/r3-camara-4-3/the-mummy-demastered-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port ZIP"></a>
 <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Cat%C3%A1logo-24292f?style=for-the-badge" alt="Ports by Dani · Catálogo"></a>
 </p>
-<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#rendimiento">Rendimiento</a> · <a href="#ayuda">Ayuda</a> · <a href="https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/tag/r36s-2026-12-28">Ver release</a></p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#rendimiento">Rendimiento</a> · <a href="#ayuda">Ayuda</a> · <a href="https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/tag/r3-camara-4-3">Ver release</a></p>
 
 Explora los túneles bajo Londres y enfréntate al ejército de Ahmanet. Este port utiliza los datos de tu [copia de PC](https://store.steampowered.com/app/630310/The_Mummy_Demastered/) y permite prepararlos en la consola o en Windows x64.
 
 > [!IMPORTANT]
 > **R3 en pruebas.** Si ya tienes una instalación compatible, ve a [Actualizar sin perder la partida](#actualizar-sin-perder-la-partida). Para una instalación nueva necesitas la carpeta completa `Mummy_Data` de Windows. Falta validar esa conversión de principio a fin.
 
+## Novedades de R3 · Cámara 4:3
+
+En **640 × 480**, la cámara recupera el ancho de referencia en las zonas verticales. En las zonas de poca altura y en la **R36S Max** se mantiene el encuadre anterior. El ajuste se comprobó en PC con los límites del mapa. Queda pendiente la comprobación física en consola.
+
+El lanzador también reconoce un perfil gráfico de dArkOS RE para equipos RK3326 compatibles. Comprueba la versión del sistema y del controlador antes de seleccionar la biblioteca privada de 32 bits. Los controladores instalados se mantienen intactos.
+
+**Si ya instalaste la [R3 anterior](https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/tag/r36s-2026-12-28)**, sigue los pasos de actualización. El lanzador distingue las dos revisiones y puede volver a preparar el contenedor al abrir el juego por primera vez.
+
 ## Requisitos
 
 | Componente | Detalle |
 |---|---|
 | Edición de PC | Windows x86 de 32 bits · Unity 5.5.3p4 Mono |
-| Descarga | 141,4 MiB en ZIP · 294,6 MiB extraídos antes de añadir el juego |
+| Descarga | 135,2 MiB en ZIP · 294,7 MiB extraídos antes de añadir el juego |
 | Espacio de trabajo | Deja al menos 2 GiB libres **después** de copiar `Mummy_Data`. |
 | Preparación | Consola Linux ARM64 o PC con Windows x64 |
 | Ejecución | Soporte ARMhf de 32 bits, EGL, OpenGL ES 3 y texturas ASTC |
@@ -32,7 +40,7 @@ El preparador de la consola funciona en ARM64 y el juego se ejecuta en ARMhf. Si
 > [!WARNING]
 > Guarda los originales fuera del port. Después de verificar la instalación, el preparador elimina de `gamedata` las copias utilizadas para liberar espacio. Esto ocurre tanto en Windows como en la consola.
 
-1. Descarga [the-mummy-demastered-r36s.zip](https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/download/r36s-2026-12-28/the-mummy-demastered-r36s.zip) y extráelo por completo. Mantén juntos `The Mummy Demastered.sh` y la carpeta `mummydemastered/`.
+1. Descarga [the-mummy-demastered-r36s.zip](https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/download/r3-camara-4-3/the-mummy-demastered-r36s.zip) y extráelo por completo. Mantén juntos `The Mummy Demastered.sh` y la carpeta `mummydemastered/`.
 2. En Windows puedes ejecutar `Verificar adaptador.cmd` antes de añadir los datos del juego.
 3. Busca `Mummy_Data` junto al ejecutable de tu copia de PC. Copia la carpeta completa dentro de `mummydemastered/gamedata/`. Incluye las escenas, texturas, `Resources` y `Managed`. Puedes omitir el EXE.
 4. Comprueba que existe `mummydemastered/gamedata/Mummy_Data/Managed/Assembly-CSharp.dll`. Si encuentras dos carpetas `Mummy_Data` anidadas, corrige la ruta. Linux distingue mayúsculas y minúsculas.
@@ -89,7 +97,7 @@ El contador empieza oculto y se actualiza aproximadamente cada segundo. La tabla
 
 **41,84 FPS de promedio** en tres pasadas comparables de R3 de unos 14 segundos cada una, frente a **15,58 FPS** en la versión anterior. Se utilizó una R36S Max con dArkOS4Clone 20261008, RK3326, Mali-G31 y pantalla de 720 × 720.
 
-Son mediciones de una prueba breve con el juego ya preparado. El rendimiento puede variar durante la campaña, especialmente al cargar una zona.
+Las mediciones corresponden a la R3 previa al ajuste de cámara. Esta revisión todavía no tiene un promedio propio. El rendimiento puede variar durante la campaña, especialmente al cargar una zona.
 
 ### Qué cambia en R3
 
@@ -97,7 +105,7 @@ Son mediciones de una prueba breve con el juego ya preparado. El rendimiento pue
 - **Físicas y memoria.** El juego reutiliza memoria para las colisiones 2D y datos de la cámara y las plataformas móviles. Se eliminan 39 llamadas de dibujo de depuración.
 - **Conversión.** El preparador convierte los shaders para OpenGL ES 3 y las texturas compatibles a bloques ASTC de 4 × 4. El lanzador selecciona el perfil gráfico y la salida de audio disponible.
 
-En las pruebas de actualización desde la base, R1 y R2, los 536 archivos internos coincidieron con la referencia R3. También se comprobó que una instalación R3 se reutiliza sin reescribir el contenedor. Quedan pendientes las pruebas físicas de imagen, sonido, mandos, guardado y transiciones en cada sistema.
+Las pruebas de actualización de la R3 anterior se realizaron antes del cambio de encuadre. Quedan pendientes las pruebas físicas de imagen, sonido, mandos, guardado y transiciones en cada sistema.
 
 ## Ayuda
 
@@ -136,6 +144,6 @@ Guarda los registros **antes de volver a abrir el port**. Las rutas de la tabla 
 
 ## Código y licencias
 
-Dani mantiene el port. Puedes consultar el [código C#](mummydemastered/source), el [lanzador](The%20Mummy%20Demastered.sh) y la [conversión gráfica](mummydemastered/tools/convert_graphics.py). Para instalar usa el ZIP de la release, que incluye las dependencias y sus avisos en `mummydemastered/licenses/`.
+Dani mantiene el port. Puedes consultar el [código C#](mummydemastered/source), el [ajuste de cámara](mummydemastered/source/framing/Frame.cs), el [lanzador](The%20Mummy%20Demastered.sh) y la [conversión gráfica](mummydemastered/tools/convert_graphics.py). Para instalar usa el ZIP de la release, que incluye las dependencias y sus avisos en `mummydemastered/licenses/`.
 
 [Mono.Cecil](mummydemastered/licenses/Mono.Cecil.txt) y [PortMaster-Unity](mummydemastered/licenses/PortMaster-Unity.txt) conservan sus licencias. El juego de WayForward y su [arte promocional](https://www.nintendo.com/es-ar/store/products/the-mummy-demastered-switch/) pertenecen a sus respectivos titulares. El port requiere los datos de tu propia copia.
