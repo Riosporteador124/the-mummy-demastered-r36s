@@ -10,15 +10,13 @@
 Explora los túneles bajo Londres y enfréntate al ejército de Ahmanet. Este port utiliza los datos de tu [copia de PC](https://store.steampowered.com/app/630310/The_Mummy_Demastered/) y permite prepararlos en la consola o en Windows x64.
 
 > [!IMPORTANT]
-> **R3 en pruebas.** Si ya tienes una instalación compatible, ve a [Actualizar sin perder la partida](#actualizar-sin-perder-la-partida). Para una instalación nueva necesitas la carpeta completa `Mummy_Data` de Windows. Falta validar esa conversión de principio a fin.
+> **[Prueba la última versión · R3 con cámara 4:3](https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/latest)**. Instala el port desde cero con la carpeta completa `Mummy_Data` de tu copia de Windows de 32 bits. Falta validar la conversión completa en consola.
 
 ## Novedades de R3 · Cámara 4:3
 
-En **640 × 480**, la cámara recupera el ancho de referencia en las zonas verticales. En las zonas de poca altura y en la **R36S Max** se mantiene el encuadre anterior. El ajuste se comprobó en PC con los límites del mapa. Queda pendiente la comprobación física en consola.
+En **640 × 480**, la cámara recupera el ancho de referencia en las zonas verticales. En las zonas de poca altura y en la **R36S Max** se mantiene el encuadre. El ajuste se comprobó en PC con los límites del mapa. Queda pendiente la comprobación física en consola.
 
 El lanzador también reconoce un perfil gráfico de dArkOS RE para equipos RK3326 compatibles. Comprueba la versión del sistema y del controlador antes de seleccionar la biblioteca privada de 32 bits. Los controladores instalados se mantienen intactos.
-
-**Si ya instalaste la [R3 anterior](https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/tag/r36s-2026-12-28)**, sigue los pasos de actualización. El lanzador distingue las dos revisiones y puede volver a preparar el contenedor al abrir el juego por primera vez.
 
 ## Requisitos
 
@@ -33,7 +31,7 @@ El lanzador también reconoce un perfil gráfico de dArkOS RE para equipos RK332
 
 El preparador de la consola funciona en ARM64 y el juego se ejecuta en ARMhf. Si el sistema solo admite aplicaciones de 64 bits, la preparación puede terminar aunque el juego no arranque.
 
-**Sistemas previstos** · dArkOSClone, ArkOSClone, dArkOS RE, dArkOS EN y DavOS. Hay mediciones previas en una R36S Max con dArkOS4Clone a 720 × 720. ArkOSClone cuenta con un perfil gráfico específico. Queda por comprobar la primera instalación en cada sistema y la imagen a 640 × 480.
+**Sistemas previstos** · dArkOSClone, ArkOSClone, dArkOS RE, dArkOS EN y DavOS. ArkOSClone cuenta con un perfil gráfico específico. Queda por comprobar la primera instalación en cada sistema y la imagen a 640 × 480.
 
 ## Instalación
 
@@ -57,21 +55,11 @@ Para interrumpir el proceso, pulsa **Select + Start**. Conserva los datos y arch
 
 Ejecuta `mummydemastered/Preparar en Windows.cmd` en la carpeta extraída. Espera el mensaje de instalación completa. Copia el lanzador y toda la carpeta `mummydemastered/`, incluidos los archivos ocultos, a `ports/`. Expulsa la tarjeta de forma segura y abre el juego desde Ports.
 
-### Actualizar sin perder la partida
+### Qué comprobar al jugar
 
-1. Guarda en un punto de guardado, cierra el juego y copia `mummydemastered/saves/` fuera de la tarjeta. Las tres ranuras son `slot1.save`, `slot2.save` y `slot3.save`.
-2. Conserva la instalación actual, incluido `mummydemastered/mummy.apk`, el OBB generado, `android_package.json`, `plugins.map` y los archivos ocultos.
-3. Extrae R3 sobre la instalación existente. **Combina las carpetas** y reemplaza solo los archivos incluidos en el ZIP. Sustituir la carpeta completa puede borrar las partidas.
-4. Abre el port o usa el preparador de Windows. Reconoce la base compatible, R1, R2 y R3. Carga tu ranura y comprueba el progreso antes de eliminar el respaldo.
+Comprueba que el juego arranque, que la imagen se vea completa y que el mando y el sonido respondan. Guarda en un punto de guardado, cierra el juego y vuelve a abrirlo para comprobar que puedes cargar la partida. Las tres ranuras locales se guardan en `mummydemastered/saves/`.
 
-<details>
-<summary>¿Cómo traslado el port a una tarjeta nueva?</summary>
-
-Extrae R3 en una carpeta nueva. Copia el `mummy.apk` de tu instalación anterior compatible dentro de `mummydemastered/gamedata/` y las partidas en `mummydemastered/saves/`. El contenedor se genera a partir de la edición de PC y no incluye las partidas. No necesitas una edición móvil.
-
-Usa una sola entrada. Si también copias `Mummy_Data`, el preparador dará prioridad a esa carpeta. Tras la preparación, conserva el archivo activo `mummydemastered/mummy.apk`.
-
-</details>
+[Cuéntanos cómo te fue](https://github.com/Riosporteador124/the-mummy-demastered-r36s/issues). Indica tu modelo de consola, sistema, resolución y si preparaste el juego en Windows o desde Ports.
 
 ## Controles
 
@@ -95,17 +83,13 @@ El contador empieza oculto y se actualiza aproximadamente cada segundo. La tabla
 
 ## Rendimiento
 
-**41,84 FPS de promedio** en tres pasadas comparables de R3 de unos 14 segundos cada una, frente a **15,58 FPS** en la versión anterior. Se utilizó una R36S Max con dArkOS4Clone 20261008, RK3326, Mali-G31 y pantalla de 720 × 720.
-
-Las mediciones corresponden a la R3 previa al ajuste de cámara. Esta revisión todavía no tiene un promedio propio. El rendimiento puede variar durante la campaña, especialmente al cargar una zona.
+El promedio de FPS de esta versión está pendiente. Pulsa el stick derecho (R3) para ver el contador durante la partida.
 
 ### Qué cambia en R3
 
 - **Gráficos.** Se desactivan 15 pases de posprocesado, incluidos el desenfoque y la oclusión ambiental. Se reducen las sombras y se evita volver a dibujar partes del mapa sin necesidad.
 - **Físicas y memoria.** El juego reutiliza memoria para las colisiones 2D y datos de la cámara y las plataformas móviles. Se eliminan 39 llamadas de dibujo de depuración.
 - **Conversión.** El preparador convierte los shaders para OpenGL ES 3 y las texturas compatibles a bloques ASTC de 4 × 4. El lanzador selecciona el perfil gráfico y la salida de audio disponible.
-
-Las pruebas de actualización de la R3 anterior se realizaron antes del cambio de encuadre. Quedan pendientes las pruebas físicas de imagen, sonido, mandos, guardado y transiciones en cada sistema.
 
 ## Ayuda
 
@@ -140,7 +124,7 @@ La huella esperada antes de preparar los datos es `35a1e7f24a70f0ae8de20d9b18e20
 
 Guarda los registros **antes de volver a abrir el port**. Las rutas de la tabla parten de `mummydemastered/`. El registro de partida se copia desde `/tmp` a `logs/game.log` al salir y puede faltar si la consola se bloquea.
 
-[Abre una incidencia](https://github.com/Riosporteador124/the-mummy-demastered-r36s/issues) con el modelo, sistema y versión, resolución, método de instalación y pasos para reproducir el fallo. Si actualizaste, indica la revisión anterior. Adjunta solo los registros relevantes, sin datos personales ni archivos del juego.
+[Abre una incidencia](https://github.com/Riosporteador124/the-mummy-demastered-r36s/issues) con el modelo, sistema y versión, resolución, método de instalación y pasos para reproducir el fallo. Adjunta solo los registros relevantes, sin datos personales ni archivos del juego.
 
 ## Código y licencias
 
