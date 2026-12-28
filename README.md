@@ -83,7 +83,7 @@ El contador empieza oculto y se actualiza aproximadamente cada segundo. La tabla
 
 ## Rendimiento
 
-El promedio de FPS de esta versión está pendiente. Pulsa el stick derecho (R3) para ver el contador durante la partida.
+Pulsa el stick derecho (R3) para ver el contador durante la partida.
 
 ### Qué cambia en R3
 
